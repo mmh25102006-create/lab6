@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
-      VARIANT: ${{ inputs.variant || 'broken' }}
+      VARIANT: ${{ inputs.variant || 'healthy' }}
     steps:
       - uses: actions/checkout@v4
       - name: Build candidate image
